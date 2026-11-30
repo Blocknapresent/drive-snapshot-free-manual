@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/JFEAAGelMTIfK4q3b">
+  <a href="https://share.google/SsyuWIs0eEtILflYY">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20MANUAL-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=B388FF" alt="Open the Manual" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most imaging tools hide their power behind complex installers. **Drive Snapshot 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/JFEAAGelMTIfK4q3b">
+  <a href="https://share.google/SsyuWIs0eEtILflYY">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20MANUAL-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=B388FF" alt="Start the Manual" />
   </a>
 </div>
@@ -178,7 +178,7 @@ Boot from WinPE and restore from the image.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/JFEAAGelMTIfK4q3b">
+  <a href="https://share.google/SsyuWIs0eEtILflYY">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20MANUAL-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=B388FF" alt="Open the Manual" />
   </a>
 </div>
